@@ -1,0 +1,30 @@
+# Private service configuration and signing material
+GoogleService-Info*.plist
+.firebaserc
+Local.xcconfig
+deepgram.setup
+.env
+.env.*
+*service-account*.json
+*firebase-adminsdk*.json
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# Local archives, research exports and build products
+/Builds/
+/output/
+/build/
+DerivedData/
+*.ipa
+*.xcarchive/
+*.xcresult/
+.firebase/
+*-debug.log
+
+# Per-user Xcode and Finder settings
+xcuserdata/
+*.xcuserstate
+.DS_Store

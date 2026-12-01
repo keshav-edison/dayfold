@@ -1,0 +1,6 @@
+// Local notebooks and simulator builds work without service configuration.
+EXCLUDED_SOURCE_FILE_NAMES = GoogleService-Info.plist
+CODE_SIGN_IDENTITY[sdk=macosx*] = -
+
+// Optional developer signing settings and bundled Firebase configuration.
+#include? "Local.xcconfig"

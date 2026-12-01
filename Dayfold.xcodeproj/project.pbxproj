@@ -1,0 +1,727 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		210779EDBAC264EAB7478924 /* Pages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E851EC88DDE94FF7993DF2B /* Pages.swift */; };
+		3FCDFC07CB1A096A435F8A66 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22C4D6DD08B4E01C44CC1CB4 /* Foundation.framework */; };
+		4C74A0B59142F733CD8F50FA /* DayfoldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD8B5C2AEEBD8D835797683A /* DayfoldApp.swift */; };
+		6539AA4AFDADEE46D8E6B9FB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D4CAD62A2864B8F1A19909B7 /* Foundation.framework */; };
+		65A03291798AF21100000001 /* JournalAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65A03291798AF21100000002 /* JournalAudio.swift */; };
+		6C1F444808C9D750B7F08A52 /* PhoneFocus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 115A03B6FEB704E6496DD46A /* PhoneFocus.swift */; };
+		70866F6618E43EBF697B5B34 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 476E7982154971BA79186ADE /* Design.swift */; };
+		789A6F121C9FC214731E14E5 /* FirebaseSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C577E5F655F2CD20C6C14F /* FirebaseSettings.swift */; };
+		7E52A73ED0F8C73229BAA854 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A8173DCFF853993459208963 /* FirebaseAuth */; };
+		7F44D886EE467FD5E14F22E7 /* DayfoldMonitor.appex in Embed focus monitor */ = {isa = PBXBuildFile; fileRef = 68B045CF5E51B6DA868963C9 /* DayfoldMonitor.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		890F23EE7221C46C04D405BD /* ShieldState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB9C5CBE09A5120BF6F9810 /* ShieldState.swift */; };
+		93BD4AE435B63D968F91907C /* FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63AAC41D53905CD275E93916 /* FocusSession.swift */; };
+		98685A0C57D45FE37CBCA44E /* Editors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69FB956581D5FA6F4AEA7E00 /* Editors.swift */; };
+		98E4898232FF253FE1C70EEA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A41FF31B7EE5C720D3BFFCFF /* Assets.xcassets */; };
+		9C90C480079BCD3A90297939 /* ShieldState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB9C5CBE09A5120BF6F9810 /* ShieldState.swift */; };
+		A2D0D02F5B032497D24A67E7 /* FirebaseNotebook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D78D68CEBC4A63DCDDE104 /* FirebaseNotebook.swift */; };
+		B6E42D00216EEF93A3F2A67D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22C4D6DD08B4E01C44CC1CB4 /* Foundation.framework */; };
+		C2890ACAAE627096E8283746 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 926CBD361D6512ED9026224C /* Model.swift */; };
+		CFC1B05F137F298A0ECC80E7 /* DayfoldUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6EEB9C85722E4B320585373 /* DayfoldUITests.swift */; };
+		D6E9B8B9031C9A2C724D94C9 /* FocusMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1752A650BD40C78003F98E16 /* FocusMonitor.swift */; };
+		DA705351C0B4011100000001 /* Journal.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA705351C0B4011100000002 /* Journal.swift */; };
+		EF0000000000000000000001 /* NotebookSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0000000000000000000000 /* NotebookSync.swift */; };
+		EF0000000000000000000011 /* SyncSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0000000000000000000010 /* SyncSettings.swift */; };
+		EF0000000000000000000021 /* FocusMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0000000000000000000020 /* FocusMode.swift */; };
+		FA6954D957BA22542C33A167 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = CDBDDEC302D5BC5B00C3F81A /* FirebaseFirestore */; };
+		FC6DC09A3179D95DCE1A5FC1 /* Share.swift in Sources */ = {isa = PBXBuildFile; fileRef = 026BE94F7B06CAF396FEA965 /* Share.swift */; };
+		DF00000000000000000FB001 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = DF00000000000000000FB002; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F2A0CF383927BBDCEC872078 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 519A2E49EC14AF4A100582ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 85C34C0F34969F37486655A2;
+			remoteInfo = Dayfold;
+		};
+		F9AD5FAE394B58FDD78D0A8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 519A2E49EC14AF4A100582ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2136DDDA30635E8F4AA79446;
+			remoteInfo = DayfoldMonitor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EF821329E1D005964A60A573 /* Embed focus monitor */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7F44D886EE467FD5E14F22E7 /* DayfoldMonitor.appex in Embed focus monitor */,
+			);
+			name = "Embed focus monitor";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00D78D68CEBC4A63DCDDE104 /* FirebaseNotebook.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FirebaseNotebook.swift; sourceTree = "<group>"; };
+		026BE94F7B06CAF396FEA965 /* Share.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Share.swift; sourceTree = "<group>"; };
+		040816DC7607089803520F06 /* Phone.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Phone.entitlements; sourceTree = "<group>"; };
+		115A03B6FEB704E6496DD46A /* PhoneFocus.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneFocus.swift; sourceTree = "<group>"; };
+		1752A650BD40C78003F98E16 /* FocusMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FocusMonitor.swift; sourceTree = "<group>"; };
+		22C4D6DD08B4E01C44CC1CB4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		403201E445ED41A2F0453BA3 /* Monitor.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Monitor.entitlements; sourceTree = "<group>"; };
+		476E7982154971BA79186ADE /* Design.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		5E024E308509F5935A8F8FB2 /* DayfoldUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DayfoldUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		63AAC41D53905CD275E93916 /* FocusSession.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FocusSession.swift; sourceTree = "<group>"; };
+		65A03291798AF21100000002 /* JournalAudio.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalAudio.swift; sourceTree = "<group>"; };
+		68B045CF5E51B6DA868963C9 /* DayfoldMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DayfoldMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		69FB956581D5FA6F4AEA7E00 /* Editors.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Editors.swift; sourceTree = "<group>"; };
+		6E851EC88DDE94FF7993DF2B /* Pages.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Pages.swift; sourceTree = "<group>"; };
+		926CBD361D6512ED9026224C /* Model.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		9BB9C5CBE09A5120BF6F9810 /* ShieldState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShieldState.swift; sourceTree = "<group>"; };
+		A1C577E5F655F2CD20C6C14F /* FirebaseSettings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FirebaseSettings.swift; sourceTree = "<group>"; };
+		A41FF31B7EE5C720D3BFFCFF /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B82DB939E30F10632E939D5B /* Dayfold.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dayfold.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD8B5C2AEEBD8D835797683A /* DayfoldApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DayfoldApp.swift; sourceTree = "<group>"; };
+		D4CAD62A2864B8F1A19909B7 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		D6EEB9C85722E4B320585373 /* DayfoldUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DayfoldUITests.swift; sourceTree = "<group>"; };
+		DA705351C0B4011100000002 /* Journal.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Journal.swift; sourceTree = "<group>"; };
+		E6763D75DFCEA63920876A26 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EF0000000000000000000000 /* NotebookSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookSync.swift; sourceTree = "<group>"; };
+		EF0000000000000000000010 /* SyncSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncSettings.swift; sourceTree = "<group>"; };
+		EF0000000000000000000020 /* FocusMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusMode.swift; sourceTree = "<group>"; };
+		DF00000000000000000FB002 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		DC0000000000000000000001 /* Dayfold.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Dayfold.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4573EBF5D8EA9E0FC4F28487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6539AA4AFDADEE46D8E6B9FB /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5377D29499AE7515F5F9D7D2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FCDFC07CB1A096A435F8A66 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8034FE7730CCE1C39CB94A94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6E42D00216EEF93A3F2A67D /* Foundation.framework in Frameworks */,
+				7E52A73ED0F8C73229BAA854 /* FirebaseAuth in Frameworks */,
+				FA6954D957BA22542C33A167 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		194AE374492BDF5A8BD2659B /* Dayfold */ = {
+			isa = PBXGroup;
+			children = (
+				BD8B5C2AEEBD8D835797683A /* DayfoldApp.swift */,
+				65A03291798AF21100000002 /* JournalAudio.swift */,
+				DA705351C0B4011100000002 /* Journal.swift */,
+				476E7982154971BA79186ADE /* Design.swift */,
+				69FB956581D5FA6F4AEA7E00 /* Editors.swift */,
+				EF0000000000000000000000 /* NotebookSync.swift */,
+				EF0000000000000000000010 /* SyncSettings.swift */,
+				EF0000000000000000000020 /* FocusMode.swift */,
+				DF00000000000000000FB002 /* GoogleService-Info.plist */,
+				926CBD361D6512ED9026224C /* Model.swift */,
+				6E851EC88DDE94FF7993DF2B /* Pages.swift */,
+				026BE94F7B06CAF396FEA965 /* Share.swift */,
+				A41FF31B7EE5C720D3BFFCFF /* Assets.xcassets */,
+				00D78D68CEBC4A63DCDDE104 /* FirebaseNotebook.swift */,
+				115A03B6FEB704E6496DD46A /* PhoneFocus.swift */,
+				63AAC41D53905CD275E93916 /* FocusSession.swift */,
+				A1C577E5F655F2CD20C6C14F /* FirebaseSettings.swift */,
+				9BB9C5CBE09A5120BF6F9810 /* ShieldState.swift */,
+				040816DC7607089803520F06 /* Phone.entitlements */,
+			);
+			name = Dayfold;
+			path = Dayfold;
+			sourceTree = "<group>";
+		};
+		3B548270C99442F332598E58 /* DayfoldMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				1752A650BD40C78003F98E16 /* FocusMonitor.swift */,
+				E6763D75DFCEA63920876A26 /* Info.plist */,
+				403201E445ED41A2F0453BA3 /* Monitor.entitlements */,
+			);
+			name = DayfoldMonitor;
+			path = DayfoldMonitor;
+			sourceTree = "<group>";
+		};
+		482AC8825B698DDABF28F36F /* DayfoldUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D6EEB9C85722E4B320585373 /* DayfoldUITests.swift */,
+			);
+			name = DayfoldUITests;
+			path = DayfoldUITests;
+			sourceTree = "<group>";
+		};
+		5AC1209614D8EF57D1A9DC2C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B82DB939E30F10632E939D5B /* Dayfold.app */,
+				5E024E308509F5935A8F8FB2 /* DayfoldUITests.xctest */,
+				68B045CF5E51B6DA868963C9 /* DayfoldMonitor.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6086AF9AFF60D1DA1E0D4FD0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F8D6E8CFEA49EB90D4C4983E /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9967DB41871A4DF035F53C8E = {
+			isa = PBXGroup;
+			children = (
+				DC0000000000000000000001 /* Dayfold.xcconfig */,
+				5AC1209614D8EF57D1A9DC2C /* Products */,
+				6086AF9AFF60D1DA1E0D4FD0 /* Frameworks */,
+				194AE374492BDF5A8BD2659B /* Dayfold */,
+				482AC8825B698DDABF28F36F /* DayfoldUITests */,
+				3B548270C99442F332598E58 /* DayfoldMonitor */,
+			);
+			sourceTree = "<group>";
+		};
+		F8D6E8CFEA49EB90D4C4983E /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				22C4D6DD08B4E01C44CC1CB4 /* Foundation.framework */,
+				D4CAD62A2864B8F1A19909B7 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2136DDDA30635E8F4AA79446 /* DayfoldMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E80DAF3A67E9A00549871B5C /* Build configuration list for PBXNativeTarget "DayfoldMonitor" */;
+			buildPhases = (
+				81F4DEBC1BCFA36A479F8AF2 /* Sources */,
+				4573EBF5D8EA9E0FC4F28487 /* Frameworks */,
+				E1137F0809E3AD0770FCB317 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DayfoldMonitor;
+			productName = DayfoldMonitor;
+			productReference = 68B045CF5E51B6DA868963C9 /* DayfoldMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		85C34C0F34969F37486655A2 /* Dayfold */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C596729FC2D937A3D12BC22 /* Build configuration list for PBXNativeTarget "Dayfold" */;
+			buildPhases = (
+				EDEA74FBD4FEF408B0652F28 /* Sources */,
+				8034FE7730CCE1C39CB94A94 /* Frameworks */,
+				C8016E8DDC9AF29247167814 /* Resources */,
+				EF821329E1D005964A60A573 /* Embed focus monitor */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DA24EC4AD6B24C3CCBBCE9AC /* PBXTargetDependency */,
+			);
+			name = Dayfold;
+			packageProductDependencies = (
+				A8173DCFF853993459208963 /* FirebaseAuth */,
+				CDBDDEC302D5BC5B00C3F81A /* FirebaseFirestore */,
+			);
+			productName = Dayfold;
+			productReference = B82DB939E30F10632E939D5B /* Dayfold.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CC9EA84320A9EDB025BE6E67 /* DayfoldUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F5376F4E5EA547819FC2557 /* Build configuration list for PBXNativeTarget "DayfoldUITests" */;
+			buildPhases = (
+				06DAD9A23175492416F670A3 /* Sources */,
+				5377D29499AE7515F5F9D7D2 /* Frameworks */,
+				636C8AD29A9BB723D0BCBF39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0298FA98FDB503CA91AE0140 /* PBXTargetDependency */,
+			);
+			name = DayfoldUITests;
+			productName = DayfoldUITests;
+			productReference = 5E024E308509F5935A8F8FB2 /* DayfoldUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		519A2E49EC14AF4A100582ED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 514E51BCBE5D7EC78764C94D /* Build configuration list for PBXProject "Dayfold" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9967DB41871A4DF035F53C8E;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				123343782997311BD14207AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 5AC1209614D8EF57D1A9DC2C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				85C34C0F34969F37486655A2 /* Dayfold */,
+				CC9EA84320A9EDB025BE6E67 /* DayfoldUITests */,
+				2136DDDA30635E8F4AA79446 /* DayfoldMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		636C8AD29A9BB723D0BCBF39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8016E8DDC9AF29247167814 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF00000000000000000FB001 /* GoogleService-Info.plist in Resources */,
+				98E4898232FF253FE1C70EEA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1137F0809E3AD0770FCB317 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		06DAD9A23175492416F670A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFC1B05F137F298A0ECC80E7 /* DayfoldUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81F4DEBC1BCFA36A479F8AF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6E9B8B9031C9A2C724D94C9 /* FocusMonitor.swift in Sources */,
+				890F23EE7221C46C04D405BD /* ShieldState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDEA74FBD4FEF408B0652F28 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C74A0B59142F733CD8F50FA /* DayfoldApp.swift in Sources */,
+				65A03291798AF21100000001 /* JournalAudio.swift in Sources */,
+				DA705351C0B4011100000001 /* Journal.swift in Sources */,
+				70866F6618E43EBF697B5B34 /* Design.swift in Sources */,
+				98685A0C57D45FE37CBCA44E /* Editors.swift in Sources */,
+				EF0000000000000000000001 /* NotebookSync.swift in Sources */,
+				EF0000000000000000000011 /* SyncSettings.swift in Sources */,
+				EF0000000000000000000021 /* FocusMode.swift in Sources */,
+				C2890ACAAE627096E8283746 /* Model.swift in Sources */,
+				210779EDBAC264EAB7478924 /* Pages.swift in Sources */,
+				FC6DC09A3179D95DCE1A5FC1 /* Share.swift in Sources */,
+				A2D0D02F5B032497D24A67E7 /* FirebaseNotebook.swift in Sources */,
+				6C1F444808C9D750B7F08A52 /* PhoneFocus.swift in Sources */,
+				93BD4AE435B63D968F91907C /* FocusSession.swift in Sources */,
+				789A6F121C9FC214731E14E5 /* FirebaseSettings.swift in Sources */,
+				9C90C480079BCD3A90297939 /* ShieldState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0298FA98FDB503CA91AE0140 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Dayfold;
+			target = 85C34C0F34969F37486655A2 /* Dayfold */;
+			targetProxy = F2A0CF383927BBDCEC872078 /* PBXContainerItemProxy */;
+		};
+		DA24EC4AD6B24C3CCBBCE9AC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DayfoldMonitor;
+			platformFilter = ios;
+			target = 2136DDDA30635E8F4AA79446 /* DayfoldMonitor */;
+			targetProxy = F9AD5FAE394B58FDD78D0A8A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1386EE6B9CDF2878E2290220 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = DayfoldMonitor/Monitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+
+				INFOPLIST_FILE = DayfoldMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.dayfold.daybook.monitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4AEE07721FCF77E4A15E026D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.dayfold.daybook.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Dayfold;
+			};
+			name = Debug;
+		};
+		88EACF6F7DBFBC684C320669 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = DayfoldMonitor/Monitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+
+				INFOPLIST_FILE = DayfoldMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.dayfold.daybook.monitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9624DC9A8986AA859469F19E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DC0000000000000000000001 /* Dayfold.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A4600A023C3920813BEDA65F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphone*]" = Dayfold/Phone.entitlements;
+
+
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "During a website focus session, Dayfold asks Chrome to keep the selected website in front.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dayfold streams your voice to Deepgram when you dictate a journal reflection.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.dayfold.daybook;
+				PRODUCT_NAME = Dayfold;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C6DFF0FD6219F16F966716F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DC0000000000000000000001 /* Dayfold.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DEA64D81935A347146C5DEFB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.dayfold.daybook.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Dayfold;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E23238A5038B33547AD719DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphone*]" = Dayfold/Phone.entitlements;
+
+
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "During a website focus session, Dayfold asks Chrome to keep the selected website in front.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dayfold streams your voice to Deepgram when you dictate a journal reflection.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.dayfold.daybook;
+				PRODUCT_NAME = Dayfold;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4F5376F4E5EA547819FC2557 /* Build configuration list for PBXNativeTarget "DayfoldUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DEA64D81935A347146C5DEFB /* Release */,
+				4AEE07721FCF77E4A15E026D /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		514E51BCBE5D7EC78764C94D /* Build configuration list for PBXProject "Dayfold" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6DFF0FD6219F16F966716F3 /* Debug */,
+				9624DC9A8986AA859469F19E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5C596729FC2D937A3D12BC22 /* Build configuration list for PBXNativeTarget "Dayfold" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E23238A5038B33547AD719DD /* Release */,
+				A4600A023C3920813BEDA65F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E80DAF3A67E9A00549871B5C /* Build configuration list for PBXNativeTarget "DayfoldMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1386EE6B9CDF2878E2290220 /* Release */,
+				88EACF6F7DBFBC684C320669 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		123343782997311BD14207AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 13.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A8173DCFF853993459208963 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 123343782997311BD14207AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		CDBDDEC302D5BC5B00C3F81A /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 123343782997311BD14207AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 519A2E49EC14AF4A100582ED /* Project object */;
+}
